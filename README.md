@@ -43,3 +43,16 @@ Selecting a __connected__ network, that will be disconnected. Instead, Selecting
 
 ## License
 tmux-networkmanager plugin is released under the [MIT License](https://opensource.org/licenses/MIT).
+
+## Paging
+
+tmux cannot draw a menu taller than the terminal, so when there are more
+entries than fit, the menu is split into pages. Use `>` / `<` (or the
+"Next page" / "Prev page" entries) to move between them.
+
+## Options
+
+```tmux
+# connection types hidden from the menu (default: loopback,bridge)
+set -g @nm-hide-types 'loopback,bridge'
+```
